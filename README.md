@@ -1,9 +1,3 @@
-# Sarawut Portfolio
-
-เว็บไซต์แนะนำตัวและแสดงข้อมูลส่วนตัวของ Sarawut Surinthong
-
+Sarawut Portfolio
 ## Live Website
 https://sarawut-portfolio-hpbw.vercel.app/
-
-## GitHub Repository
-https://github.com/Sarawutyy44/sarawut-portfolio
